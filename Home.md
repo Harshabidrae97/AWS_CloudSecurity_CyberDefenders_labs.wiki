@@ -24,7 +24,7 @@ Environment The credentials above give you access to the Security account, which
 1. **What is the full AWS CLI command used to configure credentials?**
 - aws configure
 
-2. **What is the ‘creation’ date of the bucket ‘flaws2-logs’?
+2. ** What is the ‘creation’ date of the bucket ‘flaws2-logs’?
 
 ```sh
 aws s3api list-buckets
@@ -45,20 +45,20 @@ aws s3api list-buckets
 The answer to the question is as below date-time format. 2018-11-19 20:54:31 UTC
 
 
-3. **What is the name of the first generated event -according to time?
+3. ** What is the name of the first generated event -according to time?
 ```sh
 aws s3 cp s3://flaws2-logs/AWSLogs/653711331788/CloudTrail/us-east-1/2018/11/28/653711331788_CloudTrail_us-east-1_20181128T2235Z_cR9ra7OH1rytWyXY.json.gz . --no-sign-request
 
 cat 653711331788_CloudTrail_us-east-1_20181128T2235Z_cR9ra7OH1rytWyXY.json | jq '.Records[0].eventName'
 "AssumeRole"
 ```
-4. **What source IP address generated the event dated 2018-11-28 at 23:03:20 UTC?
+4. ** What source IP address generated the event dated 2018-11-28 at 23:03:20 UTC?
 ```sh
 cat 653711331788_CloudTrail_us-east-1_20181128T2305Z_83VTWZ8Z0kiEC7Lq.json | jq '.Records[0].sourceIPAddress'
 "34.234.236.212"
 ```
 
-5. **Which IP address does not belong to Amazon AWS infrastructure?
+5. ** Which IP address does not belong to Amazon AWS infrastructure?
 
 ```sh
 cat 653711331788_CloudTrail_us-east-1_20181128T2305Z_zKlMhON7EpHala9u.json | jq '.Records[0]'
@@ -154,7 +154,7 @@ cat 653711331788_CloudTrail_us-east-1_20181128T2310Z_jQajCuiobojD8I4y.json | jq 
 "level3"
 ```
 
-7. **What was the first request issued by the user ‘level1’?
+7. ** What was the first request issued by the user ‘level1’?
 ```sh
 cat 653711331788_CloudTrail_us-east-1_20181128T2310Z_7J9NEIxrjJsrlXSd.json | jq '.Records[0].eventName'
 "CreateLogStream"
