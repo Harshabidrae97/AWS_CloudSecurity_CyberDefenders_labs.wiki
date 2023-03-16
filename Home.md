@@ -42,7 +42,7 @@ aws s3api list-buckets
     }
 }
 ```
-The answer to the question is as below date-time format. 2018-11-19 20:54:31 UTC
+- The answer to the question is as below date-time format. 2018-11-19 20:54:31 UTC
 
 
 3. **What is the name of the first generated event -according to time?**
@@ -102,7 +102,7 @@ cat 653711331788_CloudTrail_us-east-1_20181128T2305Z_zKlMhON7EpHala9u.json | jq 
   "sharedEventID": "9deca33a-d705-42ef-b425-cafe63c5011c"
 }
 ```
-**Narrowing down the answer further as below.**
+- **Narrowing down the answer further as below.**
 
 ```sh
 cat 653711331788_CloudTrail_us-east-1_20181128T2305Z_zKlMhON7EpHala9u.json | jq '.Records[0].sourceIPAddress'
@@ -148,7 +148,7 @@ cat 653711331788_CloudTrail_us-east-1_20181128T2310Z_jQajCuiobojD8I4y.json | jq 
   "recipientAccountId": "653711331788"
 }
 ```
-**Narrowing down the answer to username as below**
+- **Narrowing down the answer to username as below**
 ```sh
 cat 653711331788_CloudTrail_us-east-1_20181128T2310Z_jQajCuiobojD8I4y.json | jq '.Records[0].userIdentity.sessionContext.sessionIssuer.userName'
 "level3"
