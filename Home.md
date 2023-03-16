@@ -26,8 +26,8 @@ Environment The credentials above give you access to the Security account, which
 
 2. What is the ‘creation’ date of the bucket ‘flaws2-logs’?
 
-'''json
-- aws s3api list-buckets
+```json
+aws s3api list-buckets
 
 {
     "Buckets": [
@@ -41,7 +41,7 @@ Environment The credentials above give you access to the Security account, which
         "ID": "0ff467deaf461e549934997a2df02d29c8010173b1464262782d522bce63bf46"
     }
 }
-'''
+```
 The answer to the question is as below date-time format. 2018-11-19 20:54:31 UTC
 
 
