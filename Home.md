@@ -2,9 +2,9 @@
 
 
 ## Category
-## Cloud Security, Blue team, Incident Response
+- Cloud Security, Blue team, Incident Response
 
-* Challenge Details
+## Challenge Details
 
 * Welcome, Defender! As an incident responder, we’re granting you access to the AWS account called “Security” as an IAM user. This account contains a copy of the logs during the time period of the incident and has the ability to assume the “Security” role in the target account so you can look around to spot the misconfigurations that allowed for this attack to happen.
 
